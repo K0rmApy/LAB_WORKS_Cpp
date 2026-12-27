@@ -1,0 +1,12 @@
+t
+t 3
+tick 0
+tick -2
+tick abc
+tick 2 3
+dump
+dump a b
+foo
+help
+
+exit

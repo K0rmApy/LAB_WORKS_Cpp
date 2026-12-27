@@ -1,0 +1,4 @@
+t 3
+dump /tmp/after3.life
+t
+exit
